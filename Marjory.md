@@ -1,0 +1,1 @@
+Marjory is the main character of the game.
