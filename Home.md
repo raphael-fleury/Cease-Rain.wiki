@@ -4,7 +4,7 @@ Cease Rain is a 2D game project that started as a final paper for a Game Develop
 ## History
 
 ## Characters
-* Marjory
+* [Marjory](https://github.com/raphael-fleury/Cease-Rain/wiki/Marjory)
 * Smily
 * Lady Storm
 * Jeter
